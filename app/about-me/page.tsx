@@ -84,7 +84,7 @@ export default function AboutMePage() {
           </div>
 
           <div className="space-y-6">
-            <h1 className="text-6xl font-bold text-white tracking-tighter">Jayam Mishra</h1>
+            <h1 className="text-6xl font-bold text-white tracking-tighter">Jaya Mishra</h1>
             <p className="text-blue-400 font-mono tracking-[0.3em] uppercase text-xs">Mission Specialist: Frontend Architecture</p>
             <p className="text-slate-400 leading-relaxed text-lg">
               I am Jaya an enthusiast data explorer, I bridge the gap between complex engineering and immersive digital design.I liketo combine
