@@ -76,7 +76,7 @@ export default function AboutMePage() {
           <div className="aspect-[3/4] rounded-3xl border border-white/10 bg-white/5 overflow-hidden relative group shadow-2xl shadow-blue-500/10">
             <img 
               src="/my-photo.jpg" 
-              alt="Jayam Mishra"
+              alt="Jaya Mishra"
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#020617] via-transparent to-transparent opacity-60" />
@@ -87,7 +87,8 @@ export default function AboutMePage() {
             <h1 className="text-6xl font-bold text-white tracking-tighter">Jayam Mishra</h1>
             <p className="text-blue-400 font-mono tracking-[0.3em] uppercase text-xs">Mission Specialist: Frontend Architecture</p>
             <p className="text-slate-400 leading-relaxed text-lg">
-              Currently in my final year of Computer Science and Engineering, I bridge the gap between complex engineering and immersive digital design.
+              I am Jaya an enthusiast data explorer, I bridge the gap between complex engineering and immersive digital design.I liketo combine
+              my Analytical side to my Creative Thinking, to build the interface not only user Friendly but also interactive to feel the real Experience.
             </p>
 
             {/* INTERACTIVE CONTACT CARD */}
